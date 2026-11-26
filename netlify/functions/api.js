@@ -1,4 +1,4 @@
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwEoKhfYVn9HU4i0tFZDnkR2DlZv2aYzMAjUC-Wmpyw2pEwJZsbQLvk76ln_btvjU/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwEoKhfYVn9HU4i0tFZDnkR2DlZv2aYzMAjUC-Wmpyw2pEwJZXsbQLvk76ln_btvjU/exec";
 
 exports.handler = async (event) => {
   if (event.httpMethod !== "GET" && event.httpMethod !== "POST") {
